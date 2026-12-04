@@ -1,0 +1,37 @@
+{
+  "name": "SubSense — subscription tracker",
+  "short_name": "SubSense",
+  "description": "Every game and app subscription in one place. Track renewals, catch trials before they charge, and find wasted spending with AI.",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070714",
+  "theme_color": "#070714",
+  "categories": ["finance", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Dashboard", "url": "/app" },
+    { "name": "Add subscription", "url": "/app/subscriptions" },
+    { "name": "AI advisor", "url": "/app/advisor" }
+  ]
+}
